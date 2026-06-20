@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito de compras</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="../index.html" class="logo">
+        <span class="logo-circle">3D</span>
+        <span>Print Studio</span>
+      </a>
+      <nav class="menu">
+        <a href="../index.html#inicio">Inicio</a>
+        <a href="../index.html#productos">Productos</a>
+        <a href="../index.html#contacto">Contacto</a>
+        <a class="btn-nav cart-link" href="cart.html">Carrito <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="product-page">
+      <div class="container">
+        <div class="cart-panel">
+          <h1>Carrito de compras</h1>
+          <div id="cart-empty" class="empty-cart">Tu carrito está vacío.</div>
+          <table class="cart-table" id="cart-table">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Cantidad</th>
+                <th>Subtotal</th>
+              </tr>
+            </thead>
+            <tbody id="cart-items"></tbody>
+          </table>
+          <div class="cart-actions">
+            <button class="btn-card" id="clear-cart" type="button">Vaciar carrito</button>
+            <p id="cart-page-total" class="cart-page-total">Total: S/ 0.00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contacto">
+    <div class="container footer-grid">
+      <div>
+        <h3>3D Print Studio</h3>
+        <p>Impresiones 3D personalizadas para proyectos, regalos y decoración.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:ventas@3dprintstudio.com">ventas@3dprintstudio.com</a>
+        <a href="tel:+56912345678">+56 9 1234 5678</a>
+        <a href="../index.html#inicio">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/products.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/cart-page.js"></script>
+</body>
+</html>

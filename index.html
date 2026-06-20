@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Maker</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-circle">3D</span>
+        <span>Print Studio</span>
+      </a>
+      <nav class="menu">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#productos">Productos</a>
+        <a href="index.html#contacto">Contacto</a>
+        <a class="btn-nav cart-link" href="pages/cart.html">Carrito <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Impresiones 3D que dan vida a tus ideas</h1>
+          <p>Diseño personalizado, piezas funcionales y regalos únicos para tu hogar, oficina o proyecto profesional.</p>
+          <div class="hero-actions">
+            <a href="#productos" class="btn-primary">Explorar productos</a>
+            <a href="#contacto" class="btn-secondary">Hablar con un asesor</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>+500</strong>
+              <span>modelos vendidos</span>
+            </div>
+            <div class="stat-box">
+              <strong>24h</strong>
+              <span>entrega rápida</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="badge-card top">
+            <span>Producto destacado</span>
+            <strong>Figura personalizada</strong>
+          </div>
+          <div class="product-showcase">
+            <img src="https://images.unsplash.com/photo-1581091215367-7d1a4c2f9a6a?auto=format&fit=crop&w=900&q=80" alt="Modelo 3D" />
+          </div>
+          <div class="badge-card bottom">
+            <span>Calidad premium</span>
+            <strong>PLA + ABS</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos">
+      <div class="container">
+        <div class="section-header">
+          <h2>Productos destacados</h2>
+          <a href="#contacto">Ver catálogo completo</a>
+        </div>
+
+        <div class="products-grid" id="product-list"></div>
+
+        <div class="cart-summary">
+          <h3>Resumen de compra</h3>
+          <ul id="cart-list">
+            <li>No hay productos aún</li>
+          </ul>
+          <p id="cart-total">Total: S/ 0.00 (0 productos)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div class="container footer-grid">
+      <div>
+        <h3>3D Print Studio</h3>
+        <p>Impresiones 3D personalizadas para proyectos, regalos y decoración.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:ventas@3dprintstudio.com">ventas@3dprintstudio.com</a>
+        <a href="tel:+56912345678">+56 9 1234 5678</a>
+        <a href="#inicio">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
